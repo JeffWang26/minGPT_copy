@@ -143,6 +143,8 @@ Papers + some implementation notes:
 - No dropout is used.
 Change from main branch.
 
+Change from merge-conflict branch.
+
 ### License
 
 MIT
