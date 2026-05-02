@@ -142,7 +142,7 @@ Papers + some implementation notes:
 - iGPT-S lr 0.003
 - No dropout is used.
 Change from main branch.
-
+asdasdasd
 Change from merge-conflict branch.
 
 ### License
