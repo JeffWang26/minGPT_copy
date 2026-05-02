@@ -141,9 +141,8 @@ Papers + some implementation notes:
 - We did not use weight decay because applying a small weight decay of 0.01 did not change representation quality.
 - iGPT-S lr 0.003
 - No dropout is used.
-Change from main branch.
-asdasdasd
-Change from merge-conflict branch.
+
+Change from merge-conflict branch.asdasd. wqjadasd
 
 ### License
 
